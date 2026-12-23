@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoleHouse | Sneakers and Boots</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">SoleHouse</a>
+  <button id="openCart">Cart (<span id="count">0</span>)</button>
+</header>
+<section class="hero">
+  <h1>Sneakers for the street. Boots for everything else.</h1>
+  <p>Well-known models, clear prices, your size in two taps.</p>
+  <a class="btn" href="#shop">Shop all shoes</a>
+</section>
+<main id="shop">
+  <div class="tools">
+    <div id="filters">
+      <button data-f="All" class="on">All</button>
+      <button data-f="Sneakers">Sneakers</button>
+      <button data-f="Boots">Boots</button>
+    </div>
+    <input id="search" type="search" placeholder="Search shoes or brands" aria-label="Search">
+    <select id="sort" aria-label="Sort">
+      <option value="">Featured</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+    </select>
+  </div>
+  <div id="grid"></div>
+</main>
+<dialog id="cart">
+  <button class="close" id="closeCart">Close</button>
+  <h2>Your cart</h2>
+  <div id="items"></div>
+  <p id="total"></p>
+  <form id="checkout">
+    <input required placeholder="Full name" aria-label="Full name">
+    <input required type="email" placeholder="Email" aria-label="Email">
+    <textarea required placeholder="Delivery address" aria-label="Delivery address"></textarea>
+    <button class="btn">Place demo order</button>
+  </form>
+  <p id="msg" role="status"></p>
+</dialog>
+<footer>SoleHouse is a demo store. Brand and model names belong to their owners. Prices are samples.</footer>
+<script src="script.js"></script>
+</body>
+</html>
